@@ -1,0 +1,4 @@
+Step 1: Download pdf of the text use https://archive.org/details/EtgU_lilavati-of-bhaskaracharya-1908-khemraj/page/n16/mode/1up
+Step 2: copy path of the file and paste it in the input file path in pdf-png.py 
+Step 3: run pdf-png.py
+Step 4: run ocr-batch.py

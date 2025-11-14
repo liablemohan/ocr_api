@@ -1,0 +1,4 @@
+pdf2image
+tqdm
+PyPDF2
+selenium webdriver-manager
